@@ -1,38 +1,31 @@
-# Hi, I am Anjali Sharma!
+# Hi, I'm Anjali Sharma 👋
 
-## About Me
+B.Tech CSE (AI & ML) student at K.R. Mangalam University, Gurugram (Batch 2026–30). I build web projects and write Python programs, and I am currently sharpening my problem-solving with DSA and C++.
 
-- B.Tech CSE (AI & ML) Student at K.R. Mangalam University, Gurugram (Batch 2026–30)
-- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-- Interested in: AI-ML
+## Tech Stack
 
-## Technical Skills
-
-| Category  | Technologies                          |
-|-----------|---------------------------------------|
-| Languages | Python, JavaScript, HTML, CSS         |
-| Tools     | Git, GitHub, Linux Terminal           |
+| Category  | Technologies                    |
+|-----------|---------------------------------|
+| Languages | Python, JavaScript, HTML, CSS   |
+| Tools     | Git, GitHub, Linux Terminal     |
+| Learning  | Data Structures & Algorithms, C++ |
 
 ## Featured Projects
 
-- [CSE103 Lab — LAB 3](https://github.com/anjalivaishnav-coder/my_first_repo)
-
-  Git workflows and Markdown documentation
+- **TechFest Website** — event schedule table and feedback form for college students (HTML, CSS, JavaScript)
+- **Personal Portfolio** — About, Projects, Skills and Contact sections (HTML, CSS)
+- **Python Mini Projects** — calculator, student attendance system and to-do list (Python)
+- **CSE103 Lab — LAB 3** — Git workflows and Markdown documentation: [my_first_repo](https://github.com/anjalivaishnav-coder/my_first_repo)
 
 ## Currently Working On
 
-- Semester 1 lab projects and building daily problem-solving habits
+- Semester 1 lab projects and daily problem-solving practice
+- Learning Data Structures & Algorithms and C++
 
 ## Connect With Me
 
-- LinkedIn : https://www.linkedin.com/in/anjali-sharma-a1a6a8438
-- Email : vaishnavnageena@gmail.com
-
-<!--
-**anjalivaishnav-coder/anjalivaishnav-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
+- LinkedIn: https://www.linkedin.com/in/anjali-sharma-a1a6a8438
+- Email: vaishnavnageena@gmail.com
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
